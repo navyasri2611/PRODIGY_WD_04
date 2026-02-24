@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">MyPortfolio</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="home">
+    <div class="home-text">
+        <h1>Hello, I'm <span>NavyaSri Sadhu</span></h1>
+        <p>
+            A passionate Web Developer specializing in building responsive,
+            user-friendly websites and modern web applications using
+            HTML, CSS, and JavaScript.
+        </p>
+        <a href="#projects" class="btn">View My Work</a>
+    </div>
+
+    <div class="home-img">
+        <img src="c:\Users\navya\OneDrive\Desktop\WhatsApp Image 2026-02-24 at 10.53.55 AM.jpeg" alt="NavyaSri Sadhu">
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a dedicated and detail-oriented web developer with strong
+        front-end and back-end knowledge. I enjoy turning complex problems
+        into simple, beautiful, and intuitive designs.
+    </p>
+
+    <p><strong>Education:</strong> Bachelor's Degree in Computer Science.</p>
+
+    
+
+    <h3>Technical Skills</h3>
+    <div class="skills-list">
+        <div class="card">HTML5,CSS,Flutter</div>
+        <div class="card">Node.js Basics</div>
+        <div class="card">Git & GitHub,VS code,EXcel,Google Colab</div>
+        <div class="card">Python</div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-list">
+        <div class="card">
+            <h3>Project One</h3>
+            <p>Employee Salary prediction.</p>
+        </div>
+        <div class="card">
+            <h3>Project Two</h3>
+            <p>The Smart Angry culture system Transforming Anger into growth.</p>
+        </div>
+    
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p class="contact-subtitle">
+        Have a project in mind or want to collaborate? Send me a message!
+    </p>
+
+    <div class="contact-container">
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formMessage" class="form-message"></p>
+        </form>
+
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>Email: navyasrisadhu189@email.com</p>
+            <p>Phone: +918688093801</p>
+            <p>Location: Sathupally, Khammam</p>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <p>© <span id="year"></span> NavyaSri Sadhu | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
